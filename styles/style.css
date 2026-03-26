@@ -405,3 +405,279 @@ footer h3 {
   color: #777;
 }
 
+@media (max-width: 1279px) {
+
+  nav {
+    width: 85%;
+  }
+
+  .SecTwo {
+    padding: 60px 5%;
+    gap: 40px 20px;
+  }
+
+  .SecTwo div p {
+    width: 230px;
+    text-align: justify;
+  }
+
+  .ImgThreeSec {
+    grid-template-rows: repeat(2, 200px);
+  }
+
+  .ImgThreeSec img {
+    height: 100%;
+  }
+
+  .SecFour {
+    gap: 20px;
+    padding: 60px 5%;
+  }
+
+  .SecSeven {
+    padding: 60px 40px;
+  }
+
+}
+
+@media (max-width: 920px) {
+  header h1 {
+    font-size: 45px;
+    padding-bottom: 10px;
+  }
+
+  header p {
+    font-size: 15px;
+  }
+
+  header button {
+    padding: 12px 40px;
+  }
+
+  .SecTwo {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+
+  .ImgThreeSec {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 250px);
+    grid-template-areas:
+      "img1 img2"
+      "img3 img4"
+      "img5 img6"
+      "img7 img8";
+  }
+
+  .TextFivSec {
+    padding: 0 2%;
+  }
+
+  .Textf {
+    font-size: 20px;
+  }
+
+  .autor {
+    font-size: 7px;
+  }
+
+  .SecSix h3 {
+    font-size: 20px;
+  }
+
+  .SecSix p {
+    font-size: 10px;
+  }
+
+  .SecSix button {
+    padding: 14px 40px;
+  }
+
+  .imagen {
+    margin-top: 20px;
+  }
+
+  .SecSeven p,
+  .SecSix button {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  nav {
+    width: 90%;
+    flex-direction: column;
+    height: 7rem;
+    align-items: center;
+    justify-content: space-evenly;
+  }
+
+  header h1 {
+    margin-top: 18%;
+    font-size: 30px;
+    width: 90vw;
+  }
+
+  header p {
+    width: 60vw;
+  }
+
+  header button {
+    padding: 10px 25px;
+    font-size: 10px;
+  }
+
+  .SecTwo {
+    grid-template-columns: repeat(2, 37vw);
+    grid-template-areas:
+      "img1 img2"
+      "img3 img4"
+      "img5 img6";
+    padding: 60px 10%;
+    gap: 40px;
+  }
+
+  .SecTwo div p {
+    width: 100%;
+  }
+
+  .SecTwo div img {
+    width: auto;
+    height: 50px;
+  }
+
+  .SecTwo p {
+    font-size: 11px;
+  }
+
+  .SecFour {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 60px 10%;
+    gap: 30px;
+  }
+
+  .card img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .card h3 {
+    font-size: 16px;
+  }
+
+  .subtitleCard {
+    font-size: 10px;
+  }
+
+  .descCard {
+    font-size: 11px;
+    max-width: 160px;
+  }
+
+  .SecFive {
+    flex-direction: column;
+  }
+
+  .TextFivSec {
+    width: 100%;
+    padding: 40px 10%;
+    text-align: center;
+    align-items: center;
+  }
+
+  .SecFive img {
+    width: 100%;
+  }
+
+  .autor {
+    text-align: center;
+  }
+
+  .SecSix button {
+    padding: 12px 30px;
+  }
+
+  .SecSeven {
+    grid-template-areas:
+      "LocationDiv"
+      "ShareDiv"
+      "AboutDiv";
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, 18vh);
+    padding: 40px 10%;
+    text-align: center;
+  }
+
+  .LocationDiv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  nav {
+    max-width: 90vw;
+    display: flex;
+    flex-direction: initial;
+    flex-wrap: wrap;
+    height: 9rem;
+  }
+
+  .ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    line-height: 2px;
+  }
+
+  header {
+    height: 85vh;
+    width: 100vw;
+  }
+
+  header h1 {
+    font-size: 24px;
+    margin-top: 40px;
+  }
+
+  header p {
+    font-size: 12px;
+  }
+
+  header button {
+    margin-top: 30px;
+    padding: 12px 35px;
+  }
+
+  .SecTwo {
+    grid-template-columns: 1fr;
+    grid-template-areas: none;
+    padding: 40px 5%;
+    gap: 30px;
+  }
+
+  .ImgThreeSec {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 150px);
+  }
+
+  .SecFour {
+    grid-template-columns: 1fr;
+    padding: 40px 5%;
+    gap: 30px;
+  }
+
+  .card {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .SecSix button {
+    padding: 12px 30px;
+  }
+}
